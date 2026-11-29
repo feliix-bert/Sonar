@@ -61,14 +61,14 @@ export const getAuthenticatedContext = cache(async function getAuthenticatedCont
   const isExplicitAdmin =
     metaRole === "admin" ||
     user.email === "admin@sonar.ac.id" ||
-    user.email === "hendra.gunawan@faculty.ac.id";
+    user.email === "admin.demo@sonar.local";
 
   const isExplicitVolunteer =
     !isExplicitAdmin &&
     (metaRole === "volunteer" ||
       metaRole === "reviewer" ||
       user.email === "volunteer@sonar.ac.id" ||
-      user.email === "dewi.sartika@volunteer.sonar.ac.id");
+      user.email === "volunteer.demo@sonar.local");
 
   let roles: AppRole[];
   if (rolesRows && rolesRows.length > 0) {

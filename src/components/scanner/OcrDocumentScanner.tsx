@@ -991,7 +991,7 @@ export function OcrDocumentScanner({
                   <span>Unggah &amp; Bagikan ke Mata Kuliah</span>
                 </p>
                 <p className="text-xs text-muted-foreground">
-                  Ingin membagikan materi ini? Hasil pindai akan disimpan ke katalog perkuliahan agar dapat diakses teman sekelas dan ditinjau reviewer.
+                  Ingin membagikan materi ini? Hasil pindai akan disimpan ke katalog perkuliahan agar dapat dibagikan ke pengguna lain dan ditinjau reviewer.
                 </p>
               </div>
 

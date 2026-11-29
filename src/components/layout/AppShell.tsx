@@ -168,7 +168,7 @@ export function SidebarAccountSection({
   const displayName =
     userName?.trim() || userEmail?.split("@")[0] || (isEn ? "SONAR User" : "Pengguna SONAR");
   const displayRole = isEn
-    ? roleLabel.toLowerCase().includes("mahasiswa")
+    ? roleLabel.toLowerCase().includes("pengguna")
       ? "Student"
       : roleLabel.toLowerCase().includes("admin")
         ? "Administrator"
@@ -218,7 +218,7 @@ export function HeaderUserMenu({
   const displayName =
     userName?.trim() || userEmail?.split("@")[0] || (isEn ? "SONAR User" : "Pengguna SONAR");
   const displayRole = isEn
-    ? roleLabel.toLowerCase().includes("mahasiswa")
+    ? roleLabel.toLowerCase().includes("pengguna")
       ? "Student"
       : roleLabel.toLowerCase().includes("admin")
         ? "Administrator"

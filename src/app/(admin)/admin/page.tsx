@@ -218,7 +218,7 @@ async function AdminBody() {
           <Panel
             id="admin-create-course"
             title="Tambah Mata Kuliah Baru"
-            description="Daftarkan kode dan nama mata kuliah untuk pengelompokan materi mahasiswa."
+            description="Daftarkan kode dan nama mata kuliah untuk pengelompokan materi pengguna."
           >
             <CourseCreateForm isConfigured={snapshot.configured} />
           </Panel>

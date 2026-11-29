@@ -50,12 +50,12 @@ export default function HowItWorksPage() {
     },
     {
       step: "05",
-      title: isEn ? "Class-wide Sharing & Reusability" : "Berbagi & Penggunaan Ulang Se-Kelas",
+      title: isEn ? "Sharing & Reusability" : "Berbagi & Penggunaan Ulang",
       icon: Share2,
       tone: "bg-brand-teal text-white",
       description: isEn
-        ? "Verified materials are immediately available to all students enrolled in the same course, complete with source version tracking."
-        : "Materi terverifikasi tersedia bagi mahasiswa yang terdaftar di mata kuliah yang sama beserta pelacakan versi sumbernya.",
+        ? "Verified materials can be shared with other users and reused with source version tracking."
+        : "Materi terverifikasi dapat dibagikan ke pengguna lain dan digunakan kembali dengan pelacakan versi sumber.",
     },
   ];
 
@@ -76,8 +76,8 @@ export default function HowItWorksPage() {
           </h1>
           <p className="max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg">
             {isEn
-              ? "A structured workflow from PDF upload to independent screen reader navigation and classroom sharing."
-              : "Alur terstruktur dari pengunggahan PDF hingga pembacaan mandiri dengan pembaca layar dan berbagi antar mahasiswa dalam satu mata kuliah."}
+              ? "A structured workflow from PDF upload to independent screen reader navigation and sharing with other users."
+              : "Alur terstruktur dari pengunggahan PDF hingga pembacaan mandiri dengan pembaca layar dan berbagi ke pengguna lain."}
           </p>
         </header>
 

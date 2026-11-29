@@ -370,12 +370,12 @@ export function UploadForm({
         <div className="flex items-center justify-between gap-4 rounded-2xl bg-surface-subtle/70 px-4 py-3.5">
           <div className="space-y-0.5">
             <Label htmlFor="upload-sharing-switch" className="text-sm font-semibold">
-              Ajukan review volunteer dan bagikan ke kelas
+              Ajukan review volunteer dan bagikan ke pengguna lain
             </Label>
             <p className="text-xs text-muted-foreground font-sans">
               {shareWithCourse
-                ? "Setelah disetujui volunteer, materi dapat digunakan kembali oleh mahasiswa lain pada mata kuliah ini."
-                : "Materi hanya disimpan untuk akses pribadi Anda dan tidak muncul di perpustakaan kelas."}
+                ? "Setelah disetujui volunteer, materi dapat dibagikan ke pengguna lain dan digunakan kembali dengan pelacakan versi."
+                : "Materi hanya disimpan untuk akses pribadi Anda dan tidak muncul di pustaka bersama."}
             </p>
           </div>
           <Switch

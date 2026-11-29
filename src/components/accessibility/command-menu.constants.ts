@@ -20,16 +20,16 @@ export const COMMAND_ROUTES: CommandRouteItem[] = [
     keywords: "beranda home utama landing sonar index",
   },
   {
-    label: "Dashboard Mahasiswa",
+    label: "Dashboard Pengguna",
     href: "/dashboard",
     icon: LayoutDashboard,
-    keywords: "dashboard mahasiswa ikhtisar kelas bacaan aktif",
+    keywords: "dashboard pengguna ikhtisar materi bacaan aktif",
   },
   {
     label: "Mata Kuliah & Materi Reusable",
     href: "/courses",
     icon: BookOpen,
-    keywords: "courses mata kuliah materi silabus kelas pelajaran daftar",
+    keywords: "courses mata kuliah materi silabus daftar",
   },
   {
     label: "Pindai Materi Kuliah",

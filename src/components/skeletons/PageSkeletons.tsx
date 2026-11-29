@@ -78,7 +78,7 @@ export function SidebarAccountSkeleton() {
 export function DashboardSkeleton() {
   return (
     <SkeletonStatus
-      label="Memuat ringkasan materi dan kelas dashboard…"
+      label="Memuat ringkasan materi dan mata kuliah dashboard…"
       className="w-full max-w-7xl space-y-8"
     >
       {/* Greeting row */}

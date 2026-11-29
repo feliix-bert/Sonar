@@ -21,11 +21,11 @@ export default function HelpCenterPage() {
     },
     {
       q: isEn
-        ? "What is the difference between personal documents and verified class materials?"
-        : "Apa perbedaan dokumen pribadi dan materi terverifikasi kelas?",
+        ? "What is the difference between personal documents and verified materials?"
+        : "Apa perbedaan dokumen pribadi dan materi terverifikasi?",
       a: isEn
-        ? "Personal documents can only be viewed by their uploader. Materials submitted for volunteer review are checked for accuracy and then made available to all students enrolled in the same course."
-        : "Dokumen pribadi hanya dapat dibuka oleh pengunggahnya. Materi yang diajukan untuk review volunteer akan diperiksa keakuratannya lalu tersedia bagi seluruh mahasiswa yang terdaftar di mata kuliah yang sama.",
+        ? "Personal documents can only be viewed by their uploader. Materials submitted for volunteer review are checked for accuracy and then can be shared with other users."
+        : "Dokumen pribadi hanya dapat dibuka oleh pengunggahnya. Materi yang diajukan untuk review volunteer akan diperiksa keakuratannya lalu dapat dibagikan ke pengguna lain.",
     },
     {
       q: isEn
@@ -62,8 +62,8 @@ export default function HelpCenterPage() {
           </h1>
           <p className="max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg">
             {isEn
-              ? "Guides for using the structured document reader, volunteer verification, and class-wide material sharing."
-              : "Panduan penggunaan pembaca dokumen terstruktur, verifikasi volunteer, dan berbagi materi antar mahasiswa se-kelas."}
+              ? "Guides for using the structured document reader, volunteer verification, and sharing materials with other users."
+              : "Panduan penggunaan pembaca dokumen terstruktur, verifikasi volunteer, dan berbagi materi ke pengguna lain."}
           </p>
         </header>
 

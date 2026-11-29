@@ -52,7 +52,7 @@ async function ReviewDetailBody({
         <EmptyState
           icon={ShieldAlert}
           title="Halaman ini khusus untuk volunteer dan administrator"
-          description="Akun mahasiswa dapat membaca dan mengunduh materi terverifikasi melalui katalog mata kuliah dan halaman pembaca."
+          description="Pengguna dapat membaca dan mengunduh materi terverifikasi melalui katalog mata kuliah dan halaman pembaca."
           action={
             <Button asChild className="rounded-full">
               <Link href="/dashboard">Kembali ke dashboard</Link>

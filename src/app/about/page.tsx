@@ -30,7 +30,7 @@ export default function AboutPage() {
           <p className="max-w-3xl text-base leading-relaxed text-muted-foreground sm:text-lg">
             {isEn
               ? "SONAR empowers blind and low-vision students to independently access scanned lecture PDFs, slide decks, complex tables, and mathematical formulas."
-              : "SONAR membantu mahasiswa tunanetra dan low-vision mengakses materi perkuliahan berbentuk PDF hasil pindai, slide presentasi, tabel kompleks, dan rumus matematika secara mandiri."}
+              : "SONAR membantu pengguna tunanetra dan low-vision mengakses materi perkuliahan berbentuk PDF hasil pindai, slide presentasi, tabel kompleks, dan rumus matematika secara mandiri."}
           </p>
         </header>
 
@@ -78,15 +78,26 @@ export default function AboutPage() {
               <HeartHandshake className="size-5" aria-hidden="true" />
             </span>
             <h2 className="font-heading text-xl font-bold text-foreground">
-              {isEn ? "Class-wide Reusability" : "Penggunaan Ulang Se-Kelas"}
+              {isEn ? "Sharing with Other Users" : "Berbagi ke Pengguna Lain"}
             </h2>
             <p className="text-sm leading-relaxed text-muted-foreground">
               {isEn
-                ? "Approved materials are immediately accessible to classmates enrolled in the same course with source version tracking."
-                : "Materi yang telah disetujui volunteer langsung tersedia bagi mahasiswa lain yang terdaftar pada mata kuliah yang sama dengan pelacakan versi sumber."}
+                ? "Approved materials can be shared with other users and reused with source-version tracking."
+                : "Materi yang telah disetujui volunteer dapat dibagikan ke pengguna lain dan digunakan kembali dengan pelacakan versi sumber."}
             </p>
           </div>
         </div>
+
+        <section aria-labelledby="validation-heading" className="space-y-2 border-t border-border pt-6">
+          <h2 id="validation-heading" className="font-heading text-xl font-bold text-foreground">
+            {isEn ? "Initial Validation" : "Validasi Awal"}
+          </h2>
+          <p className="text-sm leading-relaxed text-muted-foreground">
+            {isEn
+              ? "Early input came from Alvino and Dewi, blind learners in the initial pilot in Palembang. Volunteer review involved Nurul Rahmah Aisyah (Information Systems), M. Faizal Mirzah (Computer Systems), and Radiva Aurellia (Informatics Engineering) from Universitas Sriwijaya."
+              : "Masukan awal diperoleh dari Alvino dan Dewi, pelajar tunanetra dalam uji coba awal di Palembang. Tinjauan volunteer melibatkan Nurul Rahmah Aisyah (Sistem Informasi), M. Faizal Mirzah (Sistem Komputer), dan Radiva Aurellia (Teknik Informatika) dari Universitas Sriwijaya."}
+          </p>
+        </section>
 
         <div className="flex flex-wrap items-center justify-between gap-3 border-t border-border pt-6 font-ui">
           <Button asChild size="lg" className="min-h-11 rounded-full px-6 font-semibold">

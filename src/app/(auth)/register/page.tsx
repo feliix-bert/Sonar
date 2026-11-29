@@ -10,7 +10,7 @@ export default function RegisterPage() {
   return (
     <AuthCardLayout
       title="Daftar Akun SONAR"
-      description="Bergabung sebagai mahasiswa tunanetra atau volunteer peninjau materi akademik."
+      description="Bergabung sebagai pengguna tunanetra atau volunteer peninjau materi akademik."
     >
       <AuthForm mode="register" />
     </AuthCardLayout>

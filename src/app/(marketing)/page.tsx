@@ -12,7 +12,6 @@ import {
   Headphones,
   Plus,
   Sparkles,
-  Star,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SiteHeader } from "@/components/layout/SiteHeader";
@@ -110,7 +109,6 @@ export default function LandingPage() {
       role: t("testimonial1Role"),
       university: APP_IMAGES.testimonialStudent1.university,
       quote: t("testimonial1Quote"),
-      rating: 5,
     },
     {
       src: APP_IMAGES.testimonialStudent2.src,
@@ -119,7 +117,6 @@ export default function LandingPage() {
       role: t("testimonial2Role"),
       university: APP_IMAGES.testimonialStudent2.university,
       quote: t("testimonial2Quote"),
-      rating: 5,
     },
     {
       src: APP_IMAGES.testimonialVolunteer.src,
@@ -128,7 +125,6 @@ export default function LandingPage() {
       role: t("testimonial3Role"),
       university: APP_IMAGES.testimonialVolunteer.university,
       quote: t("testimonial3Quote"),
-      rating: 5,
     },
   ];
 
@@ -277,7 +273,7 @@ export default function LandingPage() {
                       {t("heroStat1Label")}
                     </dt>
                     <dd className="mt-1 font-heading text-2xl font-extrabold tracking-tight text-foreground tabular-nums sm:text-3xl">
-                      100%
+                      Tab + Audio
                     </dd>
                     <dd className="text-[11px] font-medium text-primary font-ui">{t("heroStat1Sub")}</dd>
                   </div>
@@ -286,7 +282,7 @@ export default function LandingPage() {
                       {t("heroStat2Label")}
                     </dt>
                     <dd className="mt-1 font-heading text-2xl font-extrabold tracking-tight text-foreground tabular-nums sm:text-3xl">
-                      3+
+                      5
                     </dd>
                     <dd className="text-[11px] font-medium text-muted-foreground font-ui">
                       {t("heroStat2Sub")}
@@ -297,7 +293,7 @@ export default function LandingPage() {
                       {t("heroStat3Label")}
                     </dt>
                     <dd className="mt-1 font-heading text-2xl font-extrabold tracking-tight text-foreground tabular-nums sm:text-3xl">
-                      4.9/5
+                      90
                     </dd>
                     <dd className="text-[11px] font-medium text-muted-foreground font-ui">
                       {t("heroStat3Sub")}
@@ -519,12 +515,7 @@ export default function LandingPage() {
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
             <div className="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
               <div className="space-y-2">
-                <div className="inline-flex items-center gap-2 rounded-full bg-tint-gold px-3 py-1 text-brand-ink font-ui">
-                  <div className="flex items-center gap-0.5">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="size-3.5 fill-current" aria-hidden="true" />
-                    ))}
-                  </div>
+                <div className="inline-flex items-center rounded-full bg-tint-gold px-3 py-1 text-brand-ink font-ui">
                   <span className="text-xs font-bold">{t("testimonialsTag")}</span>
                 </div>
                 <h2
@@ -570,12 +561,6 @@ export default function LandingPage() {
                     }`}
                   >
                     <div>
-                      <div className="mb-4 inline-flex items-center gap-1 rounded-full bg-tint-gold px-2.5 py-1 text-brand-ink">
-                        {[...Array(testimonialItem.rating)].map((_, i) => (
-                          <Star key={i} className="size-3.5 fill-current" aria-hidden="true" />
-                        ))}
-                      </div>
-
                       <p className="text-sm leading-relaxed text-foreground/90 font-sans">
                         &ldquo;{testimonialItem.quote}&rdquo;
                       </p>

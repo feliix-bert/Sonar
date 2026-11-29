@@ -78,7 +78,7 @@ async function CourseDetailBody({
           <span className="inline-flex items-center gap-1.5 text-foreground">
             <ShieldCheck className="size-4 text-primary" aria-hidden="true" />
             <span>
-              {verifiedDocsCount} materi terverifikasi siap dipakai se-kelas
+              {verifiedDocsCount} materi terverifikasi siap dibagikan ke pengguna lain
             </span>
           </span>
         </div>

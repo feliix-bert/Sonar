@@ -70,7 +70,7 @@ export async function loginAction(input: {
         if (
           metaRole === "admin" ||
           email === "admin@sonar.ac.id" ||
-          email === "hendra.gunawan@faculty.ac.id"
+          email === "admin.demo@sonar.local"
         ) {
           defaultTarget = "/admin";
           roleValue = "admin";
@@ -78,7 +78,7 @@ export async function loginAction(input: {
           metaRole === "volunteer" ||
           metaRole === "reviewer" ||
           email === "volunteer@sonar.ac.id" ||
-          email === "dewi.sartika@volunteer.sonar.ac.id"
+          email === "volunteer.demo@sonar.local"
         ) {
           defaultTarget = "/review";
           roleValue = "volunteer";

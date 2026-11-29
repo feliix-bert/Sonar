@@ -683,8 +683,8 @@ export function ReviewWorkbench({
                 [
                   {
                     value: "verified",
-                    label: "Setujui dan bagikan ke kelas",
-                    hint: "Materi dapat dipakai bersama oleh mahasiswa kelas ini.",
+                    label: "Setujui dan bagikan ke pengguna lain",
+                    hint: "Materi dapat dibagikan ke pengguna lain dan digunakan kembali.",
                   },
                   {
                     value: "needs_revision",
@@ -694,7 +694,7 @@ export function ReviewWorkbench({
                   {
                     value: "in_review",
                     label: "Tandai sedang ditinjau",
-                    hint: "Simpan progres tanpa memublikasikan ke kelas.",
+                    hint: "Simpan progres tanpa membagikan ke pengguna lain.",
                   },
                 ] as const
               ).map((option) => (

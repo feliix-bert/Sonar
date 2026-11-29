@@ -710,7 +710,7 @@ function getFallbackDocumentData(fallbackDoc: DocumentRow) {
       version_id: vId,
       reviewer_id: "usr-volunteer-001",
       status: "verified",
-      notes: "Seluruh formula LaTeX, rotasi AVL, dan deskripsi taktil pohon biner telah diverifikasi. MathML terbaca lancar di NVDA dan VoiceOver. Disetujui untuk materi kelas bersama.",
+      notes: "Formula LaTeX, rotasi AVL, dan deskripsi taktil pohon biner ditinjau terhadap sumber. MathML terbaca di NVDA dan VoiceOver dalam uji terbatas. Disetujui untuk dibagikan ke pengguna lain.",
       started_at: "2026-11-17T08:00:00.000Z",
       completed_at: "2026-11-18T08:00:00.000Z",
       duration_seconds: 720,
